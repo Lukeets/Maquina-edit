@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>PrimeDom Digital – Elevate Your Success</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PrimeDom Digital - Estratégias de tráfego pago, marketing digital e vendas online para escalar resultados. Elevate Your Success." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --gold: #bfa16a;
+      --dark: #111111;
+      --offwhite: #f4f1eb;
+      --gray: #cccccc;
+      --font-title: "Montserrat", sans-serif;
+      --font-body: "Poppins", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Topbar */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 999;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(191, 161, 106, 0.3);
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--font-title);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 1.1rem;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .nav-logo span {
+      color: #fff;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.3rem;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      border: 1px solid var(--gold);
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: linear-gradient(90deg, #bfa16a, #e0c98a);
+      color: #000;
+      font-weight: 600;
+    }
+
+    /* Sections base */
+    section {
+      padding: 5rem 1.5rem;
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-family: var(--font-title);
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-size: 0.8rem;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      padding-top: 7rem;
+      background: radial-gradient(circle at top, rgba(191, 161, 106, 0.2), transparent 55%),
+                  radial-gradient(circle at bottom, #040404, #000);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-family: var(--font-title);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title span {
+      color: var(--gold);
+    }
+
+    .hero-text {
+      color: #e2e2e2;
+      max-width: 520px;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      border-radius: 999px;
+      border: 1px solid rgba(191, 161, 106, 0.4);
+      padding: 0.35rem 0.9rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #e7e7e7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #bfa16a, #e2cf95);
+      color: #111;
+      border-radius: 999px;
+      padding: 0.9rem 1.8rem;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-weight: 700;
+      border: none;
+    }
+
+    .btn-secondary {
+      border-radius: 999px;
+      padding: 0.9rem 1.5rem;
+      border: 1px solid rgba(191, 161, 106, 0.5);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f4f1eb;
+      background: transparent;
+    }
+
+    .hero-note {
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      color: #c0c0c0;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top, rgba(191, 161, 106, 0.18), #050505);
+      border-radius: 1.5rem;
+      padding: 2rem;
+      border: 1px solid rgba(191, 161, 106, 0.3);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-name {
+      font-family: var(--font-title);
+      font-size: 1.3rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .hero-role {
+      font-size: 0.85rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-desc {
+      font-size: 0.9rem;
+      color: #dedede;
+      margin-bottom: 1rem;
+    }
+
+    .hero-list {
+      font-size: 0.85rem;
+      color: #d0d0d0;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-list li {
+      margin-bottom: 0.3rem;
+    }
+
+    .hero-social {
+      font-size: 0.85rem;
+      color: #f4f1eb;
+    }
+
+    .hero-social span {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* About */
+    #sobre {
+      background: #050505;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .about-text {
+      color: #e5e5e5;
+      font-size: 0.95rem;
+    }
+
+    .about-text p + p {
+      margin-top: 0.8rem;
+    }
+
+    .about-highlight {
+      border-left: 3px solid var(--gold);
+      padding-left: 1rem;
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      color: #d6d6d6;
+    }
+
+    .about-box {
+      background: linear-gradient(145deg, #141414, #050505);
+      border-radius: 1.2rem;
+      padding: 1.8rem;
+      border: 1px solid rgba(191, 161, 106, 0.3);
+    }
+
+    .about-box h3 {
+      font-family: var(--font-title);
+      font-size: 1.1rem;
+      margin-bottom: 0.8rem;
+      color: var(--gold);
+    }
+
+    .about-box ul {
+      list-style: none;
+      font-size: 0.9rem;
+      color: #e0e0e0;
+    }
+
+    .about-box li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Services */
+    #servicos {
+      background: #070707;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .service-card {
+      background: linear-gradient(145deg, #151515, #050505);
+      border-radius: 1.2rem;
+      padding: 1.5rem;
+      border: 1px solid rgba(191, 161, 106, 0.3);
+      font-size: 0.9rem;
+      color: #dedede;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-title);
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      color: var(--gold);
+    }
+
+    .service-card p {
+      margin-bottom: 0.8rem;
+    }
+
+    .service-card ul {
+      list-style: none;
+      margin-bottom: 0.8rem;
+    }
+
+    .service-card ul li::before {
+      content: "• ";
+      color: var(--gold);
+    }
+
+    .service-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #bbbbbb;
+      margin-top: 0.5rem;
+    }
+
+    /* Packages */
+    #pacotes {
+      background: #050505;
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .package-card {
+      border-radius: 1.3rem;
+      padding: 1.8rem 1.5rem;
+      border: 1px solid rgba(191, 161, 106, 0.35);
+      background: radial-gradient(circle at top, rgba(191, 161, 106, 0.15), #050505);
+      color: #f4f1eb;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 260px;
+    }
+
+    .package-title {
+      font-family: var(--font-title);
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .package-label {
+      font-size: 0.8rem;
+      color: var(--gold);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .package-card ul {
+      list-style: none;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .package-card ul li {
+      margin-bottom: 0.4rem;
+    }
+
+    .package-note {
+      font-size: 0.78rem;
+      color: #d0d0d0;
+    }
+
+    .package-btn {
+      margin-top: 1rem;
+      align-self: flex-start;
+      padding: 0.6rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid rgba(191, 161, 106, 0.9);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    /* CTA */
+    #contato {
+      background: radial-gradient(circle at top, rgba(191, 161, 106, 0.27), #020202);
+      text-align: center;
+    }
+
+    .cta-box {
+      max-width: 720px;
+      margin: 0 auto;
+      background: rgba(0, 0, 0, 0.7);
+      border-radius: 1.8rem;
+      padding: 3rem 2rem;
+      border: 1px solid rgba(191, 161, 106, 0.5);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.8);
+    }
+
+    .cta-box h2 {
+      font-family: var(--font-title);
+      font-size: 2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .cta-box p {
+      font-size: 0.95rem;
+      color: #e6e6e6;
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta-small {
+      font-size: 0.8rem;
+      color: #cfcfcf;
+    }
+
+    .cta-highlight {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      padding: 1.5rem;
+      background: #000;
+      border-top: 1px solid rgba(191, 161, 106, 0.3);
+      font-size: 0.8rem;
+      color: #b0b0b0;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-inner a {
+      color: var(--gold);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .services-grid,
+      .packages-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-grid {
+        gap: 2.5rem;
+      }
+
+      section {
+        padding: 4rem 1.2rem;
+      }
+
+      .nav-links {
+        display: none; /* se quiser menu mobile depois, dá pra adaptar */
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-title {
+        font-size: 2rem;
+      }
+
+      .cta-box {
+        padding: 2.2rem 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <div class="nav">
+      <div class="nav-logo">PRIMEDOM <span>DIGITAL</span></div>
+      <nav class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#contato" class="nav-cta">Análise gratuita</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="topo">
+    <div class="section-inner hero-grid">
+      <div>
+        <div class="section-subtitle">Marketing digital • Tráfego pago • Vendas online</div>
+        <h1 class="hero-title">
+          Escale suas vendas<br />
+          com <span>estratégia, tráfego e performance.</span>
+        </h1>
+        <p class="hero-text">
+          A <strong>PrimeDom Digital</strong> ajuda empresas e profissionais a venderem todos os dias
+          através de campanhas inteligentes, funis bem construídos e posicionamento premium.
+        </p>
+
+        <div class="hero-badges">
+          <span class="badge">Tráfego Pago</span>
+          <span class="badge">Vendas Online</span>
+          <span class="badge">Afiliados</span>
+          <span class="badge">Consultoria Estratégica</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#contato" class="btn-primary">Quero vender mais</a>
+          <a href="#servicos" class="btn-secondary">Ver serviços</a>
+        </div>
+        <p class="hero-note">
+          ⏱ Análise rápida, direta ao ponto, sem enrolação.
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <h2 class="hero-name">Lucas Domingues</h2>
+        <div class="hero-role">Founder & Digital Strategist – PrimeDom Digital</div>
+        <p class="hero-desc">
+          Especialista em tráfego pago, vendas online e estratégias de crescimento digital.  
+          O foco é simples: transformar atenção em clientes e cliques em faturamento.
+        </p>
+        <ul class="hero-list">
+          <li>Criação de campanhas de alta performance</li>
+          <li>Funis de vendas e captação de leads</li>
+          <li>Estratégias para negócios locais, e-commerces e afiliados</li>
+        </ul>
+        <p class="hero-social">
+          Instagram: <span>@primedom.digital</span><br />
+          E-mail: <span>prime.dom.digital@gmail.com</span>
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="section-inner about-grid">
+      <div>
+        <div class="section-subtitle">Sobre a PrimeDom Digital</div>
+        <h2 class="section-title">Estratégia, clareza e execução para o seu negócio.</h2>
+        <div class="about-text">
+          <p>
+            A PrimeDom Digital nasceu com um propósito claro: ajudar empreendedores e empresas a se
+            posicionarem de forma profissional no digital e a venderem com consistência.
+          </p>
+          <p>
+            Aqui não trabalhamos com achismo. Utilizamos dados, testes e estrutura de marketing para
+            construir campanhas que realmente convertem, com foco em retorno sobre investimento.
+          </p>
+          <p>
+            Seja você iniciante no marketing digital ou alguém que já investe em anúncios, o objetivo é o mesmo:
+            <strong>elevar o nível do seu negócio e destravar o próximo patamar de resultados.</strong>
+          </p>
+        </div>
+        <div class="about-highlight">
+          “A estratégia certa te economiza tempo, dinheiro e energia.  
+          Meu papel é encurtar esse caminho para você.” – <strong>Lucas Domingues</strong>
+        </div>
+      </div>
+
+      <div class="about-box">
+        <h3>Como eu posso te ajudar</h3>
+        <ul>
+          <li>Analisando seu cenário atual e identificando oportunidades rápidas de melhoria.</li>
+          <li>Criando um plano de ação prático para seus próximos 30, 60 e 90 dias.</li>
+          <li>Desenvolvendo campanhas de tráfego pago focadas em conversão real.</li>
+          <li>Montando uma estrutura de vendas online para que seu negócio não dependa só de indicação.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="section-inner">
+      <div class="section-subtitle">Serviços</div>
+      <h2 class="section-title">O que a PrimeDom Digital faz por você.</h2>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Gestão de Tráfego Pago</h3>
+          <p>
+            Estratégias completas de anúncios em Meta Ads e Google Ads para atrair as pessoas certas,
+            no momento certo, com a mensagem certa.
+          </p>
+          <ul>
+            <li>Criação de campanhas profissionais</li>
+            <li>Segmentação avançada</li>
+            <li>Otimizações semanais</li>
+            <li>Relatórios claros e objetivos</li>
+          </ul>
+          <div class="service-tag">Ideal para negócios locais, infoprodutos e e-commerces</div>
+        </article>
+
+        <article class="service-card">
+          <h3>Estrutura de Vendas Online</h3>
+          <p>
+            Construção da base para você vender no automático, com funis bem desenhados e páginas que convertem.
+          </p>
+          <ul>
+            <li>Landing pages e páginas de captura</li>
+            <li>Sequências de oferta e remarketing</li>
+            <li>Copys persuasivas e direcionadas</li>
+            <li>Funis completos de aquisição e conversão</li>
+          </ul>
+          <div class="service-tag">Perfeito para lançamentos e produtos recorrentes</div>
+        </article>
+
+        <article class="service-card">
+          <h3>Consultoria & Afiliados</h3>
+          <p>
+            Direção estratégica para quem quer crescer com estrutura e entender exatamente o próximo passo no digital.
+          </p>
+          <ul>
+            <li>Consultoria 1:1 com diagnóstico completo</li>
+            <li>Estratégias para afiliados lucrativos</li>
+            <li>Correção de erros que travam suas vendas</li>
+            <li>Plano claro de ação para os próximos meses</li>
+          </ul>
+          <div class="service-tag">Para quem quer escalar com segurança</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACOTES -->
+  <section id="pacotes">
+    <div class="section-inner">
+      <div class="section-subtitle">Pacotes</div>
+      <h2 class="section-title">Escolha o nível de profundidade que você precisa.</h2>
+
+      <div class="packages-grid">
+        <article class="package-card">
+          <div>
+            <div class="package-label">Para começar</div>
+            <h3 class="package-title">Start</h3>
+            <ul>
+              <li>Análise do seu perfil e posicionamento</li>
+              <li>Diagnóstico dos principais gargalos</li>
+              <li>Plano de ação inicial para 30 dias</li>
+              <li>Orientações práticas para você aplicar</li>
+            </ul>
+          </div>
+          <div>
+            <p class="package-note">
+              Indicado para quem está iniciando ou nunca investiu em tráfego pago e quer dar o primeiro passo
+              com segurança.
+            </p>
+            <a href="#contato" class="package-btn">Quero começar</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div>
+            <div class="package-label">Para escalar</div>
+            <h3 class="package-title">Performance</h3>
+            <ul>
+              <li>Gestão contínua de campanhas</li>
+              <li>Criação e teste de criativos</li>
+              <li>Otimizações recorrentes</li>
+              <li>Relatórios de performance</li>
+            </ul>
+          </div>
+          <div>
+            <p class="package-note">
+              Ideal para negócios que já vendem, mas querem aumentar volume, reduzir custo por lead e conquistar previsibilidade.
+            </p>
+            <a href="#contato" class="package-btn">Quero performance</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div>
+            <div class="package-label">Nível máximo</div>
+            <h3 class="package-title">Prime</h3>
+            <ul>
+              <li>Branding e posicionamento premium</li>
+              <li>Tráfego pago + funil completo</li>
+              <li>Estratégia 360º para vendas</li>
+              <li>Suporte e acompanhamento próximos</li>
+            </ul>
+          </div>
+          <div>
+            <p class="package-note">
+              Para quem quer um acompanhamento completo, com visão estratégica e execução alinhadas à marca que
+              deseja construir.
+            </p>
+            <a href="#contato" class="package-btn">Quero o pacote Prime</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / CTA -->
+  <section id="contato">
+    <div class="section-inner">
+      <div class="cta-box">
+        <h2>Vamos elevar seus resultados no digital?</h2>
+        <p>
+          Clique no botão abaixo, me chame no direct ou envie uma mensagem.  
+          Vou analisar seu cenário e te mostrar o melhor caminho para vender mais no digital.
+        </p>
+        <div class="cta-buttons">
+          <a href="https://www.instagram.com/primedom.digital" target="_blank" class="btn-primary">
+            Falar no Instagram
+          </a>
+          <a href="mailto:prime.dom.digital@gmail.com" class="btn-secondary">
+            Enviar e-mail
+          </a>
+        </div>
+        <p class="cta-small">
+          Análise inicial gratuita, sem compromisso.  
+          <span class="cta-highlight">PrimeDom Digital – Elevate Your Success.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>© <span id="year"></span> PrimeDom Digital. Todos os direitos reservados.</div>
+      <div>Instagram: <a href="https://www.instagram.com/primedom.digital" target="_blank">@primedom.digital</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Ano automático no rodapé
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
